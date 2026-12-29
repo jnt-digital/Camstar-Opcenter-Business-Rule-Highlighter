@@ -10,6 +10,12 @@ A language file for Notepad++ that colors and folds CLFs, the business rules of 
   <img src="assets/clf-colors.png" alt="The same nine lines of an invented CLF twice. Left in one color, right with colors for the comment, control words, functions, variables and texts." width="100%">
 </p>
 
+An invented CLF in Notepad++:
+
+<p>
+  <img src="assets/notepad-clf.png" alt="Screenshot of Notepad++ with a colored CLF of 21 lines. Each block in curly brackets can be folded at the left side." width="100%">
+</p>
+
 ## Install
 
 1. Open [Camstar-BusinessRule.xml](Camstar-BusinessRule.xml) and press *Download raw file*.
@@ -39,6 +45,12 @@ The file knows 345 functions. A function that is not in the list stays without c
 | Fold or unfold one level, for example level 1 | `Alt+1` or `Alt+Shift+1` |
 | Fold or unfold the block at the cursor | `Ctrl+Alt+F` or `Ctrl+Alt+Shift+F` |
 | Mark a line, go to the next or the previous mark | `Ctrl+F2`, then `F2` or `Shift+F2` |
+
+The same CLF folded with `Alt+1`:
+
+<p>
+  <img src="assets/notepad-clf-folded.png" alt="Screenshot of Notepad++ with the same CLF. The two blocks of level 1 are folded to one line each." width="100%">
+</p>
 
 ## More tools
 
